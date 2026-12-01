@@ -51,6 +51,8 @@ I'm a cloud-native platform engineer interested in Kubernetes, infrastructure au
       <img src="https://cdn.simpleicons.org/kubernetes/326CE5" width="70" height="70" alt="Kubernetes logo" /><br />
       <strong>KCSA</strong>
     </td>
+  </tr>
+  <tr>
     <td align="center">
       <img src="https://cdn.simpleicons.org/kubernetes/326CE5" width="70" height="70" alt="Kubernetes logo" /><br />
       <strong>KCNA</strong>
@@ -65,6 +67,7 @@ I'm a cloud-native platform engineer interested in Kubernetes, infrastructure au
         <strong>HashiCorp Certified:<br />Terraform Associate (004)</strong>
       </a>
     </td>
+    <td></td>
   </tr>
 </table>
 
