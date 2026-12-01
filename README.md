@@ -36,42 +36,40 @@ I'm a cloud-native platform engineer interested in Kubernetes, infrastructure au
 <table>
   <tr>
     <td align="center">
-      <img src="https://cdn.simpleicons.org/kubernetes/326CE5" width="70" height="70" alt="Kubernetes logo" /><br />
-      <strong>CKS</strong>
+      <img src="https://cdn.simpleicons.org/kubernetes/326CE5" width="55" height="55" alt="CKS" /><br />
+      <sub><b>CKS</b></sub>
     </td>
     <td align="center">
-      <img src="https://cdn.simpleicons.org/kubernetes/326CE5" width="70" height="70" alt="Kubernetes logo" /><br />
-      <strong>CKA</strong>
+      <img src="https://cdn.simpleicons.org/kubernetes/326CE5" width="55" height="55" alt="CKA" /><br />
+      <sub><b>CKA</b></sub>
     </td>
     <td align="center">
-      <img src="https://cdn.simpleicons.org/prometheus/E6522C" width="70" height="70" alt="Prometheus logo" /><br />
-      <strong>PCA</strong>
+      <img src="https://cdn.simpleicons.org/prometheus/E6522C" width="55" height="55" alt="PCA" /><br />
+      <sub><b>PCA</b></sub>
     </td>
     <td align="center">
-      <img src="https://cdn.simpleicons.org/kubernetes/326CE5" width="70" height="70" alt="Kubernetes logo" /><br />
-      <strong>KCSA</strong>
+      <img src="https://cdn.simpleicons.org/kubernetes/326CE5" width="55" height="55" alt="KCSA" /><br />
+      <sub><b>KCSA</b></sub>
     </td>
   </tr>
   <tr>
     <td align="center">
-      <img src="https://cdn.simpleicons.org/kubernetes/326CE5" width="70" height="70" alt="Kubernetes logo" /><br />
-      <strong>KCNA</strong>
+      <img src="https://cdn.simpleicons.org/kubernetes/326CE5" width="55" height="55" alt="KCNA" /><br />
+      <sub><b>KCNA</b></sub>
     </td>
     <td align="center">
-      <img src="https://cdn.simpleicons.org/kubernetes/326CE5" width="70" height="70" alt="Kubernetes logo" /><br />
-      <strong>CKAD</strong><br /><sub>Expired</sub>
+      <img src="https://cdn.simpleicons.org/kubernetes/326CE5" width="55" height="55" alt="CKAD" /><br />
+      <sub><b>CKAD</b><br />Expired</sub>
     </td>
     <td align="center">
       <a href="https://www.credly.com/earner/earned/badge/801f1425-06f1-4ca9-898c-450615e93e51">
-        <img src="https://cdn.simpleicons.org/terraform/844FBA" width="70" height="70" alt="Terraform logo" /><br />
-        <strong>HashiCorp<br />Certified:<br />Terraform<br />Associate<br />(004)</strong>
-      </a>
+        <img src="https://cdn.simpleicons.org/terraform/844FBA" width="55" height="55" alt="HashiCorp Terraform" />
+      </a><br />
+      <sub><b>HashiCorp Terraform</b></sub>
     </td>
     <td></td>
   </tr>
 </table>
-
-The other certifications were issued by The Linux Foundation.
 
 <img src="https://raw.githubusercontent.com/HarshwardhanPatil07/assets/main/divider.gif" width="100%" alt="" />
 
