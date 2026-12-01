@@ -64,7 +64,7 @@ I'm a cloud-native platform engineer interested in Kubernetes, infrastructure au
     <td align="center">
       <a href="https://www.credly.com/earner/earned/badge/801f1425-06f1-4ca9-898c-450615e93e51">
         <img src="https://cdn.simpleicons.org/terraform/844FBA" width="70" height="70" alt="Terraform logo" /><br />
-        <strong>HashiCorp Certified:<br />Terraform Associate (004)</strong>
+        <strong>HashiCorp<br />Certified:<br />Terraform<br />Associate<br />(004)</strong>
       </a>
     </td>
     <td></td>
