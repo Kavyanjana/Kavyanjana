@@ -57,7 +57,7 @@ I'm a cloud-native platform engineer interested in Kubernetes, infrastructure au
     </td>
     <td align="center">
       <img src="https://cdn.simpleicons.org/kubernetes/326CE5" width="55" height="55" alt="CKAD" /><br />
-      <sub><b>CKAD</b><br />Expired</sub>
+      <sub><b>CKAD</b></sub>
     </td>
     <td align="center">
       <a href="https://www.credly.com/earner/earned/badge/801f1425-06f1-4ca9-898c-450615e93e51">
