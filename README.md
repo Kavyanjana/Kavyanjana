@@ -59,10 +59,21 @@ I'm a cloud-native platform engineer interested in Kubernetes, infrastructure au
       <img src="https://cdn.simpleicons.org/kubernetes/326CE5" width="70" height="70" alt="Kubernetes logo" /><br />
       <strong>CKAD</strong><br /><sub>Expired</sub>
     </td>
+    <td align="center">
+      <a href="https://www.credly.com/earner/earned/badge/801f1425-06f1-4ca9-898c-450615e93e51">
+        <img src="https://cdn.simpleicons.org/terraform/844FBA" width="70" height="70" alt="Terraform logo" /><br />
+        <strong>Terraform Associate (004)</strong>
+      </a>
+    </td>
   </tr>
 </table>
 
-All certifications were issued by The Linux Foundation.
+The Linux Foundation issued the Kubernetes and Prometheus certifications shown above.
+
+**[HashiCorp Certified: Terraform Associate (004)](https://www.credly.com/earner/earned/badge/801f1425-06f1-4ca9-898c-450615e93e51)**  
+Issued by [IBM Professional Certification](https://www.credly.com/org/ibm-professional-certification-program) on November 30, 2026; expires November 30, 2028.  
+Credential ID: `801f1425-06f1-4ca9-898c-450615e93e51`  
+The Terraform Associate certification is for cloud engineers who know fundamental... [View badge details](https://www.credly.com/earner/earned/badge/801f1425-06f1-4ca9-898c-450615e93e51).
 
 <img src="https://raw.githubusercontent.com/HarshwardhanPatil07/assets/main/divider.gif" width="100%" alt="" />
 
